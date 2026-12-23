@@ -1,0 +1,7 @@
+{
+  "name": "gr8minds-workshop",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/check-proposal.js"
+  }
+}
